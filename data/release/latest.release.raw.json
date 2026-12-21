@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": null,
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2024-12-06T18:54:28Z",
       "updated_at": "2024-12-06T18:54:28Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-aarch64-musl.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1186276,
       "digest": null,
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2024-12-06T18:54:48Z",
       "updated_at": "2024-12-06T18:54:48Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-armv6-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": null,
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2024-12-06T18:54:43Z",
       "updated_at": "2024-12-06T18:54:43Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-armv6-musl.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1262340,
       "digest": null,
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2024-12-06T18:54:43Z",
       "updated_at": "2024-12-06T18:54:43Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-armv6-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": null,
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2024-12-06T18:54:24Z",
       "updated_at": "2024-12-06T18:54:24Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-armv7-gnu.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": null,
-      "download_count": 120,
+      "download_count": 121,
       "created_at": "2024-12-06T18:54:17Z",
       "updated_at": "2024-12-06T18:54:17Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-linux-musl.sha256"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 1430494,
       "digest": null,
-      "download_count": 274,
+      "download_count": 277,
       "created_at": "2024-12-06T18:54:17Z",
       "updated_at": "2024-12-06T18:54:17Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-linux-musl.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 1068154,
       "digest": null,
-      "download_count": 205,
+      "download_count": 206,
       "created_at": "2024-12-06T18:55:59Z",
       "updated_at": "2024-12-06T18:56:00Z",
       "browser_download_url": "https://github.com/jwt-rs/jwt-ui/releases/download/v1.3.0/jwtui-windows.tar.gz"
